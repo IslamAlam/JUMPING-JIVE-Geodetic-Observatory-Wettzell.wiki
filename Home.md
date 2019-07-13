@@ -7,6 +7,11 @@ Here instruction about installation
 [Setting Up Docker for Windows and WSL to Work Flawlessly
 ](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly)
 
+
+[Setting up and running Zabbix along with Nginx and PostgreSQL using Docker-compose](https://medium.com/@erbalvindersingh/setting-up-and-running-zabbix-along-with-nginx-and-postgresql-using-docker-compose-2b1f011b0ba6)
+
+
+
 [Docker Beginner Tutorial 1](https://www.youtube.com/watch?v=wi-MGFhrad0&list=PLhW3qG5bs-L99pQsZ74f-LC-tOEsBp2rK)
 
 # Install Grafana 6 on Ubuntu / Debian
