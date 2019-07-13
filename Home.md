@@ -14,6 +14,20 @@ Here instruction about installation
 
 [Docker Beginner Tutorial 1](https://www.youtube.com/watch?v=wi-MGFhrad0&list=PLhW3qG5bs-L99pQsZ74f-LC-tOEsBp2rK)
 
+# Github links:
+
+https://github.com/monitoringartist/grafana-xxl
+
+http://yallalabs.com/linux/how-to-integrate-grafana-with-zabbix-3-4/
+
+https://computingforgeeks.com/how-to-install-grafana-6-on-ubuntu-18-04/
+
+https://computingforgeeks.com/install-zabbix-server-ubuntu-18-04/
+
+https://grafana.com/plugins/grafana-worldmap-panel/installation
+
+https://www.youtube.com/watch?v=HtqN9KPWJ1Y
+
 # Install Grafana 6 on Ubuntu / Debian
 
 ### Step 1: Update system
