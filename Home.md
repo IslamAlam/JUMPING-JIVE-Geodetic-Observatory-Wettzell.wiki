@@ -2,6 +2,13 @@ Welcome to the JUMPING-JIVE-Geodetic-Observatory-Wettzell wiki!
 
 Here instruction about installation 
 
+[Docker Running Seamlessly in Windows Subsystem Linux](https://youtu.be/wi-MGFhrad0)
+
+[Setting Up Docker for Windows and WSL to Work Flawlessly
+](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly)
+
+[Docker Beginner Tutorial 1](https://www.youtube.com/watch?v=wi-MGFhrad0&list=PLhW3qG5bs-L99pQsZ74f-LC-tOEsBp2rK)
+
 # Install Grafana 6 on Ubuntu / Debian
 
 ### Step 1: Update system
